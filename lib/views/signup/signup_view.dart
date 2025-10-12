@@ -13,7 +13,7 @@ class SignUpView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return CustomScaffold(
-      title:UText.signUpTitle,
+      title:UText.signUpTitle.tr,
       child: SingleChildScrollView(
         physics: BouncingScrollPhysics(),
         child: Padding(
@@ -33,7 +33,7 @@ class SignUpView extends StatelessWidget {
                   cursorColor:Colors.black,
                   decoration: InputDecoration(
                     prefixIcon: Icon(Icons.person,color: Colors.grey,),
-                    hintText: UText.signUpNameHintText,
+                    hintText: UText.signUpNameHintText.tr,
                     hintStyle:Theme.of(context).textTheme.bodySmall,
                     hoverColor: Colors.transparent,
                     fillColor: Colors.grey.shade300,
@@ -73,7 +73,7 @@ class SignUpView extends StatelessWidget {
                   cursorColor:Colors.black,
                   decoration: InputDecoration(
                     prefixIcon: Icon(Icons.person,color: Colors.grey,),
-                    hintText: UText.signUpLastNameHintText,
+                    hintText: UText.signUpLastNameHintText.tr,
                     hintStyle:Theme.of(context).textTheme.bodySmall,
                     hoverColor: Colors.transparent,
                     fillColor: Colors.grey.shade300,
@@ -116,7 +116,7 @@ class SignUpView extends StatelessWidget {
                         signUpController.isPassword.toggle();
                       },icon:
                       Icon(signUpController.isPassword.value?Icons.visibility_off:Icons.visibility),),
-                      hintText: UText.signUpPasswordHintText,
+                      hintText: UText.signUpPasswordHintText.tr,
                       hintStyle: Theme.of(context).textTheme.bodySmall,
                       filled: true,
                       fillColor: Colors.grey.shade300,
@@ -159,7 +159,7 @@ class SignUpView extends StatelessWidget {
                         signUpController.isConfirmPassword.toggle();
                       }, icon: Icon(signUpController.isConfirmPassword.value?
                       Icons.visibility_off:Icons.visibility),),
-                      hintText: UText.signUpConfirmPasswordHintText,
+                      hintText: UText.signUpConfirmPasswordHintText.tr,
                       hintStyle: Theme.of(context).textTheme.bodySmall,
                       filled: true,
                       fillColor: Colors.grey.shade300,
@@ -199,7 +199,7 @@ class SignUpView extends StatelessWidget {
                     onPressed: (){
                     //  signUpController.signUp();
                       signUpController.register();
-                    },child: Text(UText.signUpTitle),),
+                    },child: Text(UText.signUpTitle.tr),),
                 ),
                 //SignUp Button
                 const SizedBox(height: 20,),
@@ -207,13 +207,13 @@ class SignUpView extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Text("Already Have An Account?",style: Theme.of(context).textTheme.titleSmall!.apply(
+                    Text(UText.alreadyHaveAnAccount.tr,style: Theme.of(context).textTheme.titleSmall!.apply(
                       color:UColors.primaryColor,
                     ),
                     ),
                     TextButton(onPressed: (){
                       signUpController.goToLogin();
-                    }, child: Text(UText.loginTitle,style: Theme.of(context).textTheme.titleSmall!.copyWith(
+                    }, child: Text(UText.loginTitle.tr,style: Theme.of(context).textTheme.titleSmall!.copyWith(
                       color:UColors.primaryColor,
                     ),),),
                   ],),

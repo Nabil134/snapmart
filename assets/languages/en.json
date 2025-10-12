@@ -1,0 +1,20 @@
+{
+  "login": "login",
+  "enter_your_email": "Enter your email",
+  "enter_your_password": "Enter your password",
+  "forget_password": "Forget Password",
+  "remember_me": "Remember Me",
+  "dont_have_an_account": "Don\\'t Have An Account?",
+  "sign_up": "Sign Up",
+  "signUp_name_hint_text": "Enter your Name",
+  "signUp_last_name_hint_text": "Enter your last name",
+  "signUp_password_hint_text": "Password",
+  "confirm_password": "Confirm Password",
+  "already_have_an_account": "Already Have An Account?",
+  "english_language": "English",
+  "spanish_language":"Spanish",
+  "change_language": "Change Language",
+  "change_theme": "Change Theme",
+  "light_theme": "Light Theme",
+  "dark_theme":"Dark Theme"
+}

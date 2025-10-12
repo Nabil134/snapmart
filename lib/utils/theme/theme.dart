@@ -7,6 +7,9 @@ class UAppTheme{
   UAppTheme._();
   /*light Theme*/
 static ThemeData lightTheme=ThemeData(
+  splashColor: Colors.transparent,
+  highlightColor: Colors.transparent,
+  hoverColor: Colors.transparent,
   useMaterial3: true,
   scaffoldBackgroundColor: UColors.light,
   textTheme: UTextTheme.lightTextTheme,
@@ -30,6 +33,9 @@ static ThemeData lightTheme=ThemeData(
 /*light Theme*/
 /*dark Theme*/
   static ThemeData darkTheme=ThemeData(
+    splashColor: Colors.transparent,
+    highlightColor: Colors.transparent,
+    hoverColor: Colors.transparent,
     useMaterial3: true,
     scaffoldBackgroundColor: UColors.dark,
     textTheme: UTextTheme.darkTextTheme,

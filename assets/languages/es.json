@@ -1,0 +1,20 @@
+{
+  "login": "acceso",
+  "enter_your_email": "Introduce tu correo electrónico",
+  "enter_your_password": "Introduce tu contraseña",
+  "forget_password": "Olvidar Contraseña",
+  "remember_me": "Acuérdate de mí",
+  "dont_have_an_account": "¿No tienes una cuenta?",
+  "sign_up": "Inscribirse",
+  "signUp_name_hint_text": "Introduce tu nombre",
+  "signUp_last_name_hint_text": "Introduce tu apellido",
+  "signUp_password_hint_text": "Contraseña",
+  "confirm_password": "confirmar Contraseña",
+  "already_have_an_account": "¿Ya tienes una cuenta?",
+  "english_language": "Inglés",
+  "spanish_language":"Española",
+  "change_language": "Cambiar idioma",
+  "change_theme": "Cambiar tema",
+  "light_theme": "Tema ligero",
+  "dark_theme":"Tema oscuro"
+}

@@ -12,7 +12,7 @@ class ChangeThemeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return CustomScaffold(
-      title: UText.changeTheme,
+      title: UText.changeTheme.tr,
       child: Column(children: [
 Padding(
   padding: const EdgeInsets.all(20),
@@ -43,7 +43,7 @@ activeColor: Colors.black,
       overlayColor: MaterialStateProperty.all(Colors.transparent),
 
 
-      title: Text('Light Theme',style: TextStyle(
+      title: Text(UText.lightTheme.tr,style: TextStyle(
         color: Colors.black,
       ),),
 
@@ -75,7 +75,7 @@ activeColor: Colors.black,
         splashRadius: 0,
         overlayColor: MaterialStateProperty.all(Colors.transparent),
         activeColor: Colors.black,
-          title: Text('Dark Theme',style: TextStyle(color: Colors.black),),
+          title: Text(UText.darkTheme.tr,style: TextStyle(color: Colors.black),),
 
           value: ThemeMode.dark, groupValue: changeThemeController.themeMode.value, onChanged: (value) {
 

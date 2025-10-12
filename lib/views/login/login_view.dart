@@ -16,7 +16,7 @@ class LoginView extends StatelessWidget {
   Widget build(BuildContext context) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
     return CustomScaffold(
-      title:UText.loginTitle,
+      title:UText.loginTitle.tr,
       child: SingleChildScrollView(
         child: Padding(
           padding:  EdgeInsets.symmetric(horizontal: 14,vertical: 14),
@@ -37,7 +37,7 @@ class LoginView extends StatelessWidget {
                   cursorColor:Colors.black,
                   decoration: InputDecoration(
                     prefixIcon: Icon(Icons.email,color: Colors.grey,),
-                    hintText: UText.loginEmailHintText,
+                    hintText: UText.loginEmailHintText.tr,
                     hintStyle:Theme.of(context).textTheme.bodySmall,
                     hoverColor: Colors.transparent,
                     fillColor: Colors.grey.shade300,
@@ -80,7 +80,7 @@ class LoginView extends StatelessWidget {
                     suffixIcon: IconButton(onPressed: (){
                       loginController.isPassword.toggle();
                     },icon: Icon(loginController.isPassword.value?Icons.visibility_off:Icons.visibility),),
-                    hintText: UText.loginPasswordHintText,
+                    hintText: UText.loginPasswordHintText.tr,
                     hintStyle: Theme.of(context).textTheme.bodySmall,
                     filled: true,
                     fillColor: Colors.grey.shade300,
@@ -124,13 +124,13 @@ class LoginView extends StatelessWidget {
                           }
                           ),
                         ),
-                        Text("Remember Me",style: Theme.of(context).textTheme.titleSmall!.apply(
+                        Text(UText.rememberMe.tr,style: Theme.of(context).textTheme.titleSmall!.apply(
                           color:UColors.primaryColor,
                         ),
                         ),
                       ],
                     ),
-                    TextButton(onPressed: (){}, child: Text('Forget Password',style: Theme.of(context).textTheme.titleSmall!.copyWith(
+                    TextButton(onPressed: (){}, child: Text(UText.forgetPassword.tr,style: Theme.of(context).textTheme.titleSmall!.copyWith(
                       color:UColors.primaryColor,
                     ),),),
                   ],),
@@ -146,7 +146,7 @@ class LoginView extends StatelessWidget {
                     onPressed: (){
                     //  loginController.login();
                       loginController.loginMethod();
-                    },child: Text(UText.loginTitle),),
+                    },child: Text(UText.loginTitle.tr),),
                 ),
                 //Login Button
                 const SizedBox(height: 20,),
@@ -154,29 +154,49 @@ class LoginView extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Text("Don\'t Have An Account?",style: Theme.of(context).textTheme.titleSmall!.apply(
+                    Text(UText.dontHaveAnAccount.tr,style: Theme.of(context).textTheme.titleSmall!.apply(
                       color:UColors.primaryColor,
                     ),
                     ),
                     TextButton(onPressed: (){
                       loginController.goToSignUp();
-                    }, child: Text(UText.signUpTitle,style: Theme.of(context).textTheme.titleSmall!.copyWith(
+                    }, child: Text(UText.signUpTitle.tr,style: Theme.of(context).textTheme.titleSmall!.copyWith(
                       color:UColors.primaryColor,
                     ),),),
-                    Container(
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        color: UColors.primaryColor,
-                      ),
-                      child: IconButton(
-                        icon: Icon(
-                          isDark ? Icons.dark_mode : Icons.light_mode,
-                          size: 15,
-                          color: isDark ? UColors.textBlack : UColors.textWhite,
+                    Expanded(
+                      child: Container(
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          color: UColors.primaryColor,
                         ),
-                        onPressed: () {
-                         Get.toNamed('/changeTheme');
-                        },
+                        child: IconButton(
+                          icon: Icon(
+                            isDark ? Icons.dark_mode : Icons.light_mode,
+                            size: 15,
+                            color: isDark ? UColors.textBlack : UColors.textWhite,
+                          ),
+                          onPressed: () {
+                           Get.toNamed('/changeTheme');
+                          },
+                        ),
+                      ),
+                    ),
+                    Expanded(
+                      child: Container(
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          color: UColors.primaryColor,
+                        ),
+                        child: IconButton(
+                          icon: Icon(
+                            isDark ? Icons.language : Icons.language_outlined,
+                            size: 15,
+                            color: isDark ? UColors.textBlack : UColors.textWhite,
+                          ),
+                          onPressed: () {
+                           Get.toNamed('/changeLanguage');
+                          },
+                        ),
                       ),
                     ),
                   ],),

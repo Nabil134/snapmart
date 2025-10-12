@@ -14,4 +14,18 @@ class LocalStorage{
     return prefs.setBool(UText.themeKey, isDark);
   }
 /*saveTheme end here*/
+
+/*saveLanguage start here*/
+static Future<void> saveLanguage(String langCode) async {
+  final prefs = await SharedPreferences.getInstance();
+  prefs.setString(UText.languageKey,langCode);
+}
+/*saveLanguage end here*/
+/*getLanguage start here*/
+static Future<String?> getLanguage() async {
+final prefs = await SharedPreferences.getInstance();
+return prefs.getString(UText.languageKey);
+}
+/*getLanguage end here*/
+
 }
